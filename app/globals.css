@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #0b0e12;
+  --surface: #161b22;
+  --line: #2a3138;
+  --foam: #f4f0e8;
+  --ice: #c8d4e0;
+  --quiet: #7a8086;
+  --rust: #c45a2a;
+  --gold: #d89a4a;
+  --moss: #5c6650;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-foam: var(--foam);
+  --color-ice: var(--ice);
+  --color-quiet: var(--quiet);
+  --color-rust: var(--rust);
+  --color-gold: var(--gold);
+  --color-moss: var(--moss);
+  --font-sans: var(--font-archivo);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  background: #07090c;
+}
+
+body {
+  background: var(--ink);
+  color: var(--foam);
+  font-family: var(--font-sans), sans-serif;
+}
+
+.vessel {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 16px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--quiet);
+}
+
+.monument {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.sigil {
+  animation: breathe 2.1s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}
