@@ -1,0 +1,9 @@
+{
+  "name": "Dragon Style",
+  "short_name": "Dragon",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0e12",
+  "theme_color": "#0b0e12",
+  "description": "Board sports education, quests, representation, and sponsor boards."
+}
